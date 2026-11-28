@@ -8,6 +8,8 @@ body {
 h1 {
     text-align: center;
     font-size: 40px;
+    margin-top: 0;
+    margin-bottom: 15px;
 }
 h2 {
     text-align: center;
@@ -76,7 +78,11 @@ footer {
 address {
     font-style: normal;
     color: brown;
-   text-decoration: none;
+    text-decoration: none;
+}
+
+.address {
+    margin-bottom: 5px;
 }
 
 a {
@@ -85,7 +91,7 @@ a {
 }
 
 a:visited {
-    color: gray;
+    color: black;
     text-decoration: none;
 }
 a:hover {
@@ -94,6 +100,6 @@ a:hover {
 }
 
 a:active {
-    color: white;
+    color: brown;
     text-decoration: underline;
 }
